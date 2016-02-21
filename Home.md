@@ -1,0 +1,13 @@
+Welcome to the 2016-Zoot-Competition wiki!
+
+@todo 
+
+- Encoders
+
+- Limit Switch positioning with mechanical team present
+
+- Pot values - figure out 15 inch limit (see rule book for game)
+
+- Shifting (in process)
+
+- Autonomous
