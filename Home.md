@@ -8,3 +8,4 @@ Welcome to the 2016-Zoot-Competition wiki!
 - Shifting (in process)
 - Autonomous
 - Test monitor on driver station
+- driving normalization using gyro
