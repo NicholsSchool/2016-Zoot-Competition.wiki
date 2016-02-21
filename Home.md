@@ -9,3 +9,4 @@ Welcome to the 2016-Zoot-Competition wiki!
 - Autonomous
 - Test monitor on driver station
 - driving normalization using gyro
+- third camera
