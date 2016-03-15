@@ -2,6 +2,14 @@ Welcome to the 2016-Zoot-Competition wiki!
 
 @todo 
 
+Zoot Checklist:
+-Rotate Electrical Board supports
+-Check Webdahsboard for talons (Configuration, etc.)
+-Check Motor Directions (Auto3 Class)
+-Check Pot extreme Values
+-Test Autochooser
+-Put Boolean on the dashboard to check for ball intake
+
 - Encoders
 - Limit Switch positioning with mechanical team present
 - ~~Pot values~~ & Math/Trig - figure out 15 inch limit formula
