@@ -2,13 +2,14 @@ Welcome to the 2016-Zoot-Competition wiki!
 
 @todo 
 
-Zoot Checklist:
+Zoot Checklist At Every Comepetition:
 * Check Webdahsboard for talons (Configuration, etc.)
 * Check Motor Directions (Auto3 Class)
 * Check Pot extreme Values
 * Test Autochooser
-* Put Boolean on the dashboard to check for ball intake
+* Put Boolean on the dashboard to check for ball intake  
 
+Other Items To Do:
 - Encoders
 - ~~Limit Switch positioning with mechanical team present~~
 - ~~Pot values~~ & Math/Trig - figure out 15 inch limit formula
