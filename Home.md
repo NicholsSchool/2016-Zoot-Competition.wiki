@@ -11,6 +11,8 @@ Zoot Checklist At Every Comepetition:
 
 Other Items To Do:
 - Encoders
+- Add Shooting Functions to each Defense Crossing Auto
+- Test Winch motor at Full Speed (Currently at 85%)
 - ~~Limit Switch positioning with mechanical team present~~
 - ~~Pot values~~ & Math/Trig - figure out 15 inch limit formula
 - ~~Shifting using pneumatics~~
